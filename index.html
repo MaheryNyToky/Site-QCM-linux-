@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synthèse Administration Système Linux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-container">
+        <header class="quiz-header">
+            <h1>Administration Système Linux</h1>
+            <button id="btn-restart-permanent" class="btn btn-danger" style="margin-bottom: 1rem; font-size: 0.9rem;">🔄 Recommencer le quiz</button>
+            <div class="progress-container" aria-hidden="true">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p id="progress-text" class="progress-text">Chargement du Quiz...</p>
+        </header>
+
+        <section id="question-section" aria-live="polite">
+            <h2 id="question-title" class="question-title"></h2>
+            
+            <form id="answers-form" class="answers-grid">
+                </form>
+
+            <div id="open-answer-container" class="hidden">
+                <p class="instruction">Tapez la commande exacte ci-dessous :</p>
+                <div class="terminal-input-wrapper">
+                    <span class="terminal-prefix">$</span>
+                    <input type="text" id="user-open-answer" placeholder="Entrez votre commande ici..." autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+        </section>
+
+        <section id="feedback-section" class="feedback hidden" aria-live="assertive">
+            <h3 id="feedback-title"></h3>
+            <div id="feedback-text" class="feedback-text"></div>
+        </section>
+
+        <div class="controls">
+            <button id="btn-prev" class="btn btn-secondary hidden">Question précédente</button>
+            <button id="btn-validate" class="btn btn-primary" disabled>Valider la réponse</button>
+            <button id="btn-next" class="btn btn-secondary hidden">Question suivante</button>
+        </div>
+
+        <section id="results-section" class="results hidden">
+            <h2>Résultats du QCM</h2>
+            <p id="score-display" class="score"></p>
+            <div class="result-controls">
+                <button id="btn-restart-all" class="btn btn-primary">Recommencer tout le Quiz</button>
+                <button id="btn-restart-wrong" class="btn btn-secondary hidden">Refaire uniquement mes erreurs</button>
+                <button id="btn-clear-save" class="btn btn-danger">Effacer ma sauvegarde</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
